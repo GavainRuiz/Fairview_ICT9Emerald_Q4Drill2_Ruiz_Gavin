@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Switch Statement</h1>
+
+    <button class="btn btn-info" onclick="teamRank()">Rank</button>
+
+    <script>
+        function teamRank(){
+            var rank = "1st";
+
+            var message = "Champions";
+
+            switch(true){
+                case(rank === "1st"): 
+                message = "Champion!";
+                break;
+                case(rank === "2nd"):
+                message = "Second Place!";
+                break;
+                case(rank === "3rd"):
+                message = "Third place!";
+                break;
+                case(rank === "4nd"): 
+                message = "Last Place!";
+
+            }
+        }
+        let team = "Green";//string bouks
+
+        switch(team){
+            case "Green":
+                alert("Go Green Hornets!");
+                break;
+            case "Blue":
+                alert("Go blue bears for the lose")
+            case "Red":
+                alert("Go Red Bulldogs!")
+                break;
+            case "Yellow":
+                alert("Go Yellow Tigers")
+                break;
+        }
+    </script>
+    
+</body>
+</html>
